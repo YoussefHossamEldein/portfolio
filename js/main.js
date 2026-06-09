@@ -57,87 +57,139 @@ const DATA = {
         projects: {
             title: "Projects", subtitle: "Things I've built",
             items: [
-                {
-                    id: 1, featured: true,
-                    name: "Bank Management System", icon: "🏦",
-                    highlight: "EF Core + SQL Server",
-                    desc: "Database-driven banking system with full CRUD operations, Entity Framework Core, and SQL Server integration. Implements OOP principles and relational database design.",
-                    tech: ["C#", "SQL Server", "EF Core"],
-                    github: "https://github.com/YoussefHossamEldein/BankManagementSystem",
-                    demo: null
-                },
-                {
-                    id: 2, featured: true,
-                    name: "Library Management System", icon: "📚",
-                    highlight: "OOP Design",
-                    desc: "Console-based library management system implementing core OOP principles with clean and modular architecture for managing books, members, and borrowing records.",
-                    tech: ["C#", "OOP"],
-                    github: "https://github.com/YoussefHossamEldein/LibrarySystem",
-                    demo: null
-                },
-                {
-                    id: 3, featured: true,
-                    name: "Product Management System", icon: "📦",
-                    highlight: "Responsive UI",
-                    desc: "CRUD application with responsive UI and dynamic product handling. Built with vanilla JavaScript for fast and lightweight performance.",
-                    tech: ["JavaScript", "HTML", "CSS"],
-                    github: "https://github.com/YoussefHossamEldein/Product-Management-System",
-                    demo: null
-                },
-                {
-                    id: 4, featured: false,
-                    name: "Omnifood Website", icon: "🍔",
-                    highlight: "100% Responsive",
-                    desc: "Fully responsive modern landing page for a food delivery service, built with pure HTML/CSS featuring smooth animations and mobile-first design.",
-                    tech: ["HTML", "CSS"],
-                    github: "https://github.com/YoussefHossamEldein/Omnifood-",
-                    demo: null
-                },
-                {
-                    id: 5, featured: false,
-                    name: "Vehicle Control System", icon: "🚗",
-                    highlight: "Automotive Embedded",
-                    desc: "Automotive simulation system implementing embedded control logic for vehicle management with modular C-language architecture.",
-                    tech: ["C Language"],
-                    github: "https://github.com/YoussefHossamEldein/-C-Programming-Language-Vehicle-Control-System",
-                    demo: null
-                },
-                {
-                    id: 6, featured: false,
-                    name: "Stopwatch System", icon: "⏱️",
-                    highlight: "Interrupt-based",
-                    desc: "Interrupt-based timer system using GPIO and ATmega32. Implements accurate timekeeping with 7-segment display output.",
-                    tech: ["Embedded C", "AVR", "ATmega32"],
-                    github: "https://github.com/YoussefHossamEldein/Stopwatch_ATmega32",
-                    demo: null
-                },
-                {
-                    id: 7, featured: false,
-                    name: "Fan Controller", icon: "🌡️",
-                    highlight: "ADC & PWM",
-                    desc: "Temperature-controlled fan system using ADC for temperature sensing and PWM for fan speed control with ATmega32.",
-                    tech: ["Embedded C", "ATmega32", "ADC", "PWM"],
-                    github: "https://github.com/YoussefHossamEldein/Fan_Controller_System_ATmega32",
-                    demo: null
-                },
-                {
-                    id: 8, featured: false,
-                    name: "Distance Measuring System", icon: "📏",
-                    highlight: "Ultrasonic Sensor",
-                    desc: "Ultrasonic sensor integration with LCD display output for real-time distance measurement.",
-                    tech: ["Embedded Systems"],
-                    github: "https://github.com/YoussefHossamEldein/DistanceMeasuringSystem_ATmega32",
-                    demo: null
-                },
-                {
-                    id: 9, featured: false,
-                    name: "Door Locker System", icon: "🔐",
-                    highlight: "EEPROM + Keypad",
-                    desc: "Secure locking system with EEPROM-based password storage and keypad authentication for access control.",
-                    tech: ["Embedded Systems"],
-                    github: "https://github.com/YoussefHossamEldein/SmartDoorLockingSystem_ATmega32",
-                    demo: null
-                }
+                items: [
+    {
+        id: 10,
+        featured: true,
+        name: "Store Management System",
+        icon: "🛒",
+        highlight: "ASP.NET Core + Angular + CQRS",
+        desc: "Full-stack Store Management System built with ASP.NET Core Web API and Angular. Implements CQRS architecture using MediatR, Entity Framework Core, SQL Server, and RESTful APIs. Features product, category, inventory and stock management with a modern responsive Angular frontend.",
+        tech: ["ASP.NET Core", "Angular", "CQRS", "MediatR", "EF Core", "SQL Server"],
+        github: "https://github.com/YoussefHossamEldein/StoreManagementSystem",
+        demo: "https://store-management-frontend-ib8izelf4.vercel.app/dashboard"
+    },
+
+    {
+        id: 11,
+        featured: true,
+        name: "Gym Management System",
+        icon: "🏋️",
+        highlight: "MVC + N-Tier Architecture",
+        desc: "Gym Management System built with ASP.NET Core MVC using N-Tier Architecture. Implements Repository and Service patterns to manage members, trainers, memberships, sessions, schedules and plans using Entity Framework Core and SQL Server.",
+        tech: ["ASP.NET Core MVC", "EF Core", "SQL Server", "N-Tier", "Repository Pattern"],
+        github: "https://github.com/YoussefHossamEldein/GymManagementSystem",
+        demo: null
+    },
+
+    {
+        id: 1,
+        featured: true,
+        name: "Bank Management System",
+        icon: "🏦",
+        highlight: "EF Core + SQL Server",
+        desc: "Database-driven banking system with full CRUD operations, Entity Framework Core, and SQL Server integration. Implements OOP principles and relational database design.",
+        tech: ["C#", "SQL Server", "EF Core"],
+        github: "https://github.com/YoussefHossamEldein/BankManagementSystem",
+        demo: null
+    },
+
+    {
+        id: 2,
+        featured: false,
+        name: "Library Management System",
+        icon: "📚",
+        highlight: "OOP Design",
+        desc: "Console-based library management system implementing core OOP principles with clean and modular architecture for managing books, members, and borrowing records.",
+        tech: ["C#", "OOP"],
+        github: "https://github.com/YoussefHossamEldein/LibrarySystem",
+        demo: null
+    },
+
+    {
+        id: 3,
+        featured: false,
+        name: "Product Management System",
+        icon: "📦",
+        highlight: "Responsive UI",
+        desc: "CRUD application with responsive UI and dynamic product handling. Built with vanilla JavaScript for fast and lightweight performance.",
+        tech: ["JavaScript", "HTML", "CSS"],
+        github: "https://github.com/YoussefHossamEldein/Product-Management-System",
+        demo: null
+    },
+
+    {
+        id: 4,
+        featured: false,
+        name: "Omnifood Website",
+        icon: "🍔",
+        highlight: "100% Responsive",
+        desc: "Fully responsive modern landing page for a food delivery service, built with pure HTML/CSS featuring smooth animations and mobile-first design.",
+        tech: ["HTML", "CSS"],
+        github: "https://github.com/YoussefHossamEldein/Omnifood-",
+        demo: null
+    },
+
+    {
+        id: 5,
+        featured: false,
+        name: "Vehicle Control System",
+        icon: "🚗",
+        highlight: "Automotive Embedded",
+        desc: "Automotive simulation system implementing embedded control logic for vehicle management with modular C-language architecture.",
+        tech: ["C Language"],
+        github: "https://github.com/YoussefHossamEldein/-C-Programming-Language-Vehicle-Control-System",
+        demo: null
+    },
+
+    {
+        id: 6,
+        featured: false,
+        name: "Stopwatch System",
+        icon: "⏱️",
+        highlight: "Interrupt-based",
+        desc: "Interrupt-based timer system using GPIO and ATmega32. Implements accurate timekeeping with 7-segment display output.",
+        tech: ["Embedded C", "AVR", "ATmega32"],
+        github: "https://github.com/YoussefHossamEldein/Stopwatch_ATmega32",
+        demo: null
+    },
+
+    {
+        id: 7,
+        featured: false,
+        name: "Fan Controller",
+        icon: "🌡️",
+        highlight: "ADC & PWM",
+        desc: "Temperature-controlled fan system using ADC for temperature sensing and PWM for fan speed control with ATmega32.",
+        tech: ["Embedded C", "ATmega32", "ADC", "PWM"],
+        github: "https://github.com/YoussefHossamEldein/Fan_Controller_System_ATmega32",
+        demo: null
+    },
+
+    {
+        id: 8,
+        featured: false,
+        name: "Distance Measuring System",
+        icon: "📏",
+        highlight: "Ultrasonic Sensor",
+        desc: "Ultrasonic sensor integration with LCD display output for real-time distance measurement.",
+        tech: ["Embedded Systems"],
+        github: "https://github.com/YoussefHossamEldein/DistanceMeasuringSystem_ATmega32",
+        demo: null
+    },
+
+    {
+        id: 9,
+        featured: false,
+        name: "Door Locker System",
+        icon: "🔐",
+        highlight: "EEPROM + Keypad",
+        desc: "Secure locking system with EEPROM-based password storage and keypad authentication for access control.",
+        tech: ["Embedded Systems"],
+        github: "https://github.com/YoussefHossamEldein/SmartDoorLockingSystem_ATmega32",
+        demo: null
+    }
+]
             ]
         },
         experience: {
