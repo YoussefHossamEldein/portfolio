@@ -189,7 +189,7 @@ const DATA = {
         github: "https://github.com/YoussefHossamEldein/SmartDoorLockingSystem_ATmega32",
         demo: null
     }
-]
+
             ]
         },
         experience: {
