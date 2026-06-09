@@ -57,7 +57,7 @@ const DATA = {
         projects: {
             title: "Projects", subtitle: "Things I've built",
             items: [
-                items: [
+                
     {
         id: 10,
         featured: true,
