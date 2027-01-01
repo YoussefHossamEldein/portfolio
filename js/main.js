@@ -5,25 +5,25 @@ const DATA = {
     en: {
         nav: {
             home: "Home", about: "About", skills: "Skills",
-            projects: "Projects", experience: "Experience", contact: "Contact"
+            projects: "Projects", experience: "Experience", certificates: "Certificates", contact: "Contact"
         },
         hero: {
             greeting: "Hi, I'm",
             name: "Youssef Hossam",
-            role: "Backend .NET Developer",
-            tagline: "Building scalable systems & high-performance RESTful APIs.",
+            role: "Full Stack .NET Developer",
+            tagline: "Building enterprise systems with ASP.NET Core, clean architecture and Angular.",
             cta_projects: "View Projects",
             cta_contact: "Contact Me",
             cta_cv: "View CV",
             stats: [
-                { value: "9+",    label: "Projects Built" },
+                { value: "12",    label: "Projects Built" },
                 { value: "3.43",  label: "GPA" },
                 { value: "Grade A", label: "Graduation Project" }
             ]
         },
         about: {
             title: "About Me", subtitle: "Who I am",
-            bio: "Electronics & Communication Engineering graduate with a strong focus on Backend Software Engineering. Experienced in building scalable systems using C#, .NET, and Entity Framework Core, with a deep understanding of system optimization derived from Embedded Systems development.",
+            bio: "Full Stack .NET Developer at Digital Business Systems (DBS MENA), building ERP, Loyalty, POS and Inventory features for an SAP-integrated Retail Management System. I work with ASP.NET Core, Entity Framework Core, SQL Server and Angular, and bring an Electronics & Communication Engineering background with experience in embedded systems.",
             info: [
                 { icon: "📍", text: "Sheikh Zayed, Giza, Egypt" },
                 { icon: "🎓", text: "BSc Electronics & Communication Engineering — Misr University for Science and Technology (2019–2024)" },
@@ -34,8 +34,8 @@ const DATA = {
             stats: [
                 { value: "3.43",    label: "GPA",                        gradient: "linear-gradient(135deg,#0ea5e9,#06b6d4)" },
                 { value: "Grade A", label: "Graduation Project",          gradient: "linear-gradient(135deg,#10b981,#14b8a6)" },
-                { value: "9+",      label: "Projects Built",              gradient: "linear-gradient(135deg,#f59e0b,#f97316)" },
-                { value: "6+",      label: "Certifications & Trainings",  gradient: "linear-gradient(135deg,#3b82f6,#6366f1)" }
+                { value: "12",      label: "Projects Built",              gradient: "linear-gradient(135deg,#f59e0b,#f97316)" },
+                { value: "9",       label: "Certificates",  gradient: "linear-gradient(135deg,#3b82f6,#6366f1)" }
             ],
             languages: [
                 { lang: "Arabic",  level: "Native" },
@@ -45,11 +45,12 @@ const DATA = {
         skills: {
             title: "Skills", subtitle: "Technologies I work with",
             categories: [
-                { icon: "🖥️", name: "Backend",           items: ["C#", "ASP.NET Core", ".NET MVC", "Web API", "Entity Framework Core", "LINQ", "JWT", "Identity Framework"] },
-                { icon: "🗄️", name: "Database",          items: ["SQL Server", "Relational Database Design", "SQL"] },
-                { icon: "🎨", name: "Frontend",           items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "Angular"] },
-                { icon: "☁️", name: "Cloud & DevOps",    items: ["AWS (EC2, S3, IAM)", "Load Balancer", "EBS", "Linux Administration", "CI/CD Basics"] },
-                { icon: "🔧", name: "Tools",              items: ["Git", "GitHub", "Postman"] },
+                { icon: "🖥️", name: "Backend",           items: ["C#", "ASP.NET Core", ".NET MVC", "Web API", "Entity Framework Core", "LINQ", "JWT", "Identity", "MediatR", "AutoMapper", "FluentValidation"] },
+                { icon: "🏗️", name: "System Design & Architecture", items: ["System Design", "Clean / Onion Architecture", "N-Tier", "CQRS", "SOLID", "Design Patterns", "Repository & Unit of Work"] },
+                { icon: "🗄️", name: "Database",          items: ["SQL Server", "PostgreSQL", "Redis", "Relational Database Design"] },
+                { icon: "🎨", name: "Frontend",           items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "Angular", "Micro-Frontends"] },
+                { icon: "☁️", name: "Cloud & DevOps",    items: ["AWS (EC2, S3, IAM)", "Load Balancer", "EBS", "Docker", "Linux Administration", "CI/CD Basics"] },
+                { icon: "🔧", name: "Tools",              items: ["Git", "GitHub", "Postman", "Swagger"] },
                 { icon: "⚙️", name: "Embedded Systems",  items: ["Embedded C", "AVR", "ARM", "STM32", "ESP32", "UART", "SPI", "I2C", "CAN", "LIN", "PCB Design"] },
                 { icon: "🌐", name: "Networking",         items: ["OSI Model", "Routing & Switching", "CCNA"] }
             ]
@@ -57,197 +58,349 @@ const DATA = {
         projects: {
             title: "Projects", subtitle: "Things I've built",
             items: [
-                
-    {
-        id: 10,
-        featured: true,
-        name: "Store Management System",
-        icon: "🛒",
-        highlight: "ASP.NET Core + Angular + CQRS",
-        desc: "Full-stack Store Management System built with ASP.NET Core Web API and Angular. Implements CQRS architecture using MediatR, Entity Framework Core, SQL Server, and RESTful APIs. Features product, category, inventory and stock management with a modern responsive Angular frontend.",
-        tech: ["ASP.NET Core", "Angular", "CQRS", "MediatR", "EF Core", "SQL Server"],
-        github: "https://github.com/YoussefHossamEldein/StoreManagementSystem",
-        demo: "https://store-management-frontend-ib8izelf4.vercel.app/dashboard"
-    },
-
-    {
-        id: 11,
-        featured: true,
-        name: "Gym Management System",
-        icon: "🏋️",
-        highlight: "MVC + N-Tier Architecture",
-        desc: "Gym Management System built with ASP.NET Core MVC using N-Tier Architecture. Implements Repository and Service patterns to manage members, trainers, memberships, sessions, schedules and plans using Entity Framework Core and SQL Server.",
-        tech: ["ASP.NET Core MVC", "EF Core", "SQL Server", "N-Tier", "Repository Pattern"],
-        github: "https://github.com/YoussefHossamEldein/GymManagementSystem",
-        demo: null
-    },
-
-    {
-        id: 1,
-        featured: true,
-        name: "Bank Management System",
-        icon: "🏦",
-        highlight: "EF Core + SQL Server",
-        desc: "Database-driven banking system with full CRUD operations, Entity Framework Core, and SQL Server integration. Implements OOP principles and relational database design.",
-        tech: ["C#", "SQL Server", "EF Core"],
-        github: "https://github.com/YoussefHossamEldein/BankManagementSystem",
-        demo: null
-    },
-
-    {
-        id: 2,
-        featured: false,
-        name: "Library Management System",
-        icon: "📚",
-        highlight: "OOP Design",
-        desc: "Console-based library management system implementing core OOP principles with clean and modular architecture for managing books, members, and borrowing records.",
-        tech: ["C#", "OOP"],
-        github: "https://github.com/YoussefHossamEldein/LibrarySystem",
-        demo: null
-    },
-
-    {
-        id: 3,
-        featured: false,
-        name: "Product Management System",
-        icon: "📦",
-        highlight: "Responsive UI",
-        desc: "CRUD application with responsive UI and dynamic product handling. Built with vanilla JavaScript for fast and lightweight performance.",
-        tech: ["JavaScript", "HTML", "CSS"],
-        github: "https://github.com/YoussefHossamEldein/Product-Management-System",
-        demo: null
-    },
-
-    {
-        id: 4,
-        featured: false,
-        name: "Omnifood Website",
-        icon: "🍔",
-        highlight: "100% Responsive",
-        desc: "Fully responsive modern landing page for a food delivery service, built with pure HTML/CSS featuring smooth animations and mobile-first design.",
-        tech: ["HTML", "CSS"],
-        github: "https://github.com/YoussefHossamEldein/Omnifood-",
-        demo: null
-    },
-
-    {
-        id: 5,
-        featured: false,
-        name: "Vehicle Control System",
-        icon: "🚗",
-        highlight: "Automotive Embedded",
-        desc: "Automotive simulation system implementing embedded control logic for vehicle management with modular C-language architecture.",
-        tech: ["C Language"],
-        github: "https://github.com/YoussefHossamEldein/-C-Programming-Language-Vehicle-Control-System",
-        demo: null
-    },
-
-    {
-        id: 6,
-        featured: false,
-        name: "Stopwatch System",
-        icon: "⏱️",
-        highlight: "Interrupt-based",
-        desc: "Interrupt-based timer system using GPIO and ATmega32. Implements accurate timekeeping with 7-segment display output.",
-        tech: ["Embedded C", "AVR", "ATmega32"],
-        github: "https://github.com/YoussefHossamEldein/Stopwatch_ATmega32",
-        demo: null
-    },
-
-    {
-        id: 7,
-        featured: false,
-        name: "Fan Controller",
-        icon: "🌡️",
-        highlight: "ADC & PWM",
-        desc: "Temperature-controlled fan system using ADC for temperature sensing and PWM for fan speed control with ATmega32.",
-        tech: ["Embedded C", "ATmega32", "ADC", "PWM"],
-        github: "https://github.com/YoussefHossamEldein/Fan_Controller_System_ATmega32",
-        demo: null
-    },
-
-    {
-        id: 8,
-        featured: false,
-        name: "Distance Measuring System",
-        icon: "📏",
-        highlight: "Ultrasonic Sensor",
-        desc: "Ultrasonic sensor integration with LCD display output for real-time distance measurement.",
-        tech: ["Embedded Systems"],
-        github: "https://github.com/YoussefHossamEldein/DistanceMeasuringSystem_ATmega32",
-        demo: null
-    },
-
-    {
-        id: 9,
-        featured: false,
-        name: "Door Locker System",
-        icon: "🔐",
-        highlight: "EEPROM + Keypad",
-        desc: "Secure locking system with EEPROM-based password storage and keypad authentication for access control.",
-        tech: ["Embedded Systems"],
-        github: "https://github.com/YoussefHossamEldein/SmartDoorLockingSystem_ATmega32",
-        demo: null
-    }
-
+                {
+                    id: 1,
+                    featured: true,
+                    name: "E-Commerce Platform",
+                    icon: "🛍️",
+                    highlight: "Onion Architecture + Stripe",
+                    desc: "Full-stack store with an ASP.NET Core API and an Angular storefront. Uses the Repository, Unit of Work and Specification patterns, Redis baskets, Identity with JWT, and Stripe payments with webhooks.",
+                    tech: [
+                        "ASP.NET Core 8",
+                        "Angular",
+                        "EF Core",
+                        "SQL Server",
+                        "Redis",
+                        "Stripe"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/E-Commerce_Backend",
+                    frontend: "https://github.com/YoussefHossamEldein/ecommerce-frontend",
+                    demo: null
+                },
+                {
+                    id: 2,
+                    featured: true,
+                    name: "Store Management System",
+                    icon: "🛒",
+                    highlight: "CQRS + Angular Signals",
+                    desc: "Full-stack system for managing products, customers and orders. The API applies CQRS with MediatR, JWT authentication and PostgreSQL, and is containerized with Docker. The Angular dashboard uses signals and route guards.",
+                    tech: [
+                        "ASP.NET Core 9",
+                        "Angular",
+                        "CQRS",
+                        "MediatR",
+                        "PostgreSQL",
+                        "Docker"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/StoreBackendPreFinal",
+                    frontend: "https://github.com/YoussefHossamEldein/StoreManagementFrontend",
+                    demo: null
+                },
+                {
+                    id: 3,
+                    featured: true,
+                    name: "Gym Management System",
+                    icon: "🏋️",
+                    highlight: "MVC + N-Tier Architecture",
+                    desc: "ASP.NET Core MVC application for managing members, trainers, plans and sessions, with role-based authorization, an analytics view, and the Repository and Unit of Work patterns.",
+                    tech: [
+                        "ASP.NET Core MVC",
+                        "EF Core",
+                        "SQL Server",
+                        "Identity",
+                        "AutoMapper"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/GymManagementSystem",
+                    frontend: null,
+                    demo: "http://gymwebapplicaiton.runasp.net/"
+                },
+                {
+                    id: 4,
+                    featured: false,
+                    name: "Bank Management System",
+                    icon: "🏦",
+                    highlight: "EF Core + SQL Server",
+                    desc: "Console banking application for managing customers, accounts and account status on a relational EF Core data model.",
+                    tech: [
+                        "C#",
+                        "SQL Server",
+                        "EF Core"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/BankManagementSystem",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 5,
+                    featured: false,
+                    name: "Library Management System",
+                    icon: "📚",
+                    highlight: "OOP Design",
+                    desc: "Console-based library system applying core OOP principles to manage books, members and borrowing records.",
+                    tech: [
+                        "C#",
+                        "OOP"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/LibrarySystem",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 6,
+                    featured: false,
+                    name: "Product Management System",
+                    icon: "📦",
+                    highlight: "Vanilla JavaScript",
+                    desc: "CRUD application with a responsive UI and dynamic product handling, built with vanilla JavaScript.",
+                    tech: [
+                        "JavaScript",
+                        "HTML",
+                        "CSS"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/Product-Management-System",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 7,
+                    featured: false,
+                    name: "Omnifood Website",
+                    icon: "🍔",
+                    highlight: "Responsive Design",
+                    desc: "Responsive landing page for a food delivery service, built with HTML and CSS.",
+                    tech: [
+                        "HTML",
+                        "CSS"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/Omnifood-",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 8,
+                    featured: false,
+                    name: "Vehicle Control System",
+                    icon: "🚗",
+                    highlight: "Automotive Embedded",
+                    desc: "Simulation of vehicle control logic based on engine state and sensor readings, written in C.",
+                    tech: [
+                        "C"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/-C-Programming-Language-Vehicle-Control-System",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 9,
+                    featured: false,
+                    name: "Stopwatch System",
+                    icon: "⏱️",
+                    highlight: "Interrupt-based",
+                    desc: "Interrupt-driven stopwatch on ATmega32 with a 7-segment display.",
+                    tech: [
+                        "Embedded C",
+                        "AVR",
+                        "ATmega32"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/Stopwatch_ATmega32",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 10,
+                    featured: false,
+                    name: "Fan Controller",
+                    icon: "🌡️",
+                    highlight: "ADC & PWM",
+                    desc: "Temperature-controlled fan using ADC for sensing and PWM for speed control on ATmega32.",
+                    tech: [
+                        "Embedded C",
+                        "ATmega32",
+                        "ADC",
+                        "PWM"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/Fan_Control_System_ATmega32",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 11,
+                    featured: false,
+                    name: "Distance Measuring System",
+                    icon: "📏",
+                    highlight: "Ultrasonic Sensor",
+                    desc: "Measures distance with an ultrasonic sensor and shows it on an LCD.",
+                    tech: [
+                        "Embedded C",
+                        "ATmega32"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/DistanceMeasuringSystem_ATmega32",
+                    frontend: null,
+                    demo: null
+                },
+                {
+                    id: 12,
+                    featured: false,
+                    name: "Door Locker System",
+                    icon: "🔐",
+                    highlight: "EEPROM + Keypad",
+                    desc: "Door lock using two ATmega32 microcontrollers, keypad entry and an EEPROM-stored password.",
+                    tech: [
+                        "Embedded C",
+                        "ATmega32",
+                        "EEPROM"
+                    ],
+                    github: "https://github.com/YoussefHossamEldein/SmartDoorLockingSystem_Atmega32",
+                    frontend: null,
+                    demo: null
+                }
             ]
         },
         experience: {
             title: "Experience & Training", subtitle: "My journey",
             items: [
                 {
-                    role: "Backend Intern", company: "Digital Business Systems – MENA",
-                    period: "March 2026 – Present", type: "work",
+                    role: "Full Stack Engineer (.NET & Angular)",
+                    company: "Digital Business Systems – DBS MENA",
+                    period: "Jul 2026 – Present",
+                    type: "work",
                     cert: null,
                     points: [
-                        "Develop backend services using C#, .NET, and ASP.NET Core Web APIs.",
-                        "Design and manage databases using SQL Server and Entity Framework Core.",
-                        "Build and test RESTful APIs following best practices.",
-                        "Collaborate via Git and GitHub with branch strategies and code reviews."
+                        "Develop an enterprise Retail Management System integrated with SAP, using .NET, CQRS and Angular micro-frontends.",
+                        "ERP: purchase orders, goods receipts and vendor invoices, from API to Angular screens.",
+                        "Loyalty: customer tiers, coupons, product categories, material groups, bulk import and export, and points redemption.",
+                        "POS: warranty management, plus fixes across online orders, cash clearances, incentives and promotions.",
+                        "Inventory and Authorization: bulk QR codes, stock and expiry count improvements, and department user assignment."
                     ]
                 },
                 {
-                    role: "Backend .NET Diploma", company: "Route Academy",
-                    period: "2025 – Present", type: "training",
-                    cert: null,
+                    role: "Full Stack .NET Developer Intern",
+                    company: "Digital Business Systems – DBS MENA",
+                    period: "Apr 2026 – Jul 2026",
+                    type: "work",
+                    cert: "https://drive.google.com/file/d/1Px4t6LvVJMErPvaXgT-Z6xaMfQxoWi_K/view",
                     points: [
-                        "Comprehensive .NET backend training covering C#, OOP, SOLID, EF Core, ASP.NET Core MVC & Web APIs.",
-                        "Hands-on projects building scalable RESTful APIs and database-driven applications."
+                        "Developed backend services and RESTful APIs with C# and ASP.NET Core, using SQL Server and Entity Framework Core.",
+                        "Collaborated through Git with branching strategies and code reviews."
                     ]
                 },
                 {
-                    role: "AWS Cloud & CI/CD Training", company: "Cloud Native Base Camp",
-                    period: "2024", type: "training",
-                    cert: null,
+                    role: "Back-End .NET Diploma — Top Achiever",
+                    company: "Route Academy",
+                    period: "Nov 2025 – Jul 2026",
+                    type: "training",
+                    cert: "https://drive.google.com/file/d/1AYR0TPtHvM8CgaKkDc8_8gTpysmNH91d/view",
                     points: [
-                        "Hands-on training with AWS services: EC2, S3, IAM, Load Balancer, EBS.",
-                        "Linux administration and CI/CD pipeline basics."
+                        "Covered C#, OOP, SOLID, EF Core, ASP.NET Core MVC and Web APIs through hands-on projects."
                     ]
                 },
                 {
-                    role: "Embedded Systems Diploma", company: "Edges for Training",
-                    period: "2023 – 2024", type: "training",
-                    cert: null,
+                    role: "AWS DevOps Training",
+                    company: "Cloud Native Base Camp",
+                    period: "Jan 2026 – Mar 2026",
+                    type: "training",
+                    cert: "https://drive.google.com/file/d/18sA1_liwRBGLepN1B7gA5GnHMRo6OAju/view",
                     points: [
-                        "Deep dive into embedded C, AVR/ARM/STM32/ESP32 microcontrollers.",
-                        "Communication protocols: UART, SPI, I2C, CAN, LIN. Multiple hands-on projects."
+                        "Hands-on training with EC2, S3, IAM, Load Balancer and EBS, plus Linux administration and CI/CD basics."
                     ]
                 },
                 {
-                    role: "CCNA Training", company: "WE Egypt",
-                    period: "2023", type: "training",
-                    cert: null,
+                    role: "Embedded Systems Diploma",
+                    company: "Edges for Training",
+                    period: "Jun 2023 – Nov 2023",
+                    type: "training",
+                    cert: "https://drive.google.com/file/d/1eYXPQ8Sr9ofYG5KoCAM64YXN_woICgnT/view",
                     points: [
-                        "OSI model, routing & switching fundamentals, and network configuration basics."
+                        "Embedded C, AVR and ARM microcontrollers, and the UART, SPI, I2C, CAN and LIN protocols."
                     ]
                 },
                 {
-                    role: "Web Development", company: "Udacity",
-                    period: "2022", type: "training",
+                    role: "CCNA Training",
+                    company: "Telecom Egypt (WE)",
+                    period: "Jul 2022",
+                    type: "training",
+                    cert: "https://drive.google.com/file/d/1Z73clBy5OrL_IQ2QICBB5UUp4V5qMlER/view",
+                    points: [
+                        "Introduction to Networks, and Switching, Routing and Wireless Essentials."
+                    ]
+                },
+                {
+                    role: "Web Development",
+                    company: "Udacity",
+                    period: "Jul 2022 – Sep 2022",
+                    type: "training",
                     cert: null,
                     points: [
-                        "Frontend web development fundamentals including HTML, CSS, and JavaScript."
+                        "Frontend fundamentals with HTML, CSS and JavaScript."
                     ]
+                }
+            ]
+        },
+        certificates: {
+            title: "Certificates", subtitle: "Verified learning",
+            items: [
+                {
+                    name: "Back-End .NET Core Diploma — Top Achiever",
+                    issuer: "Route Academy",
+                    date: "Aug 2026",
+                    img: "assets/certificates/route.jpg",
+                    url: "https://drive.google.com/file/d/1AYR0TPtHvM8CgaKkDc8_8gTpysmNH91d/view"
+                },
+                {
+                    name: "Full Stack Developer Internship",
+                    issuer: "Digital Business Systems (DBS MENA)",
+                    date: "Jul 2026",
+                    img: "assets/certificates/dbs.jpg",
+                    url: "https://drive.google.com/file/d/1Px4t6LvVJMErPvaXgT-Z6xaMfQxoWi_K/view"
+                },
+                {
+                    name: "AWS DevOps",
+                    issuer: "Cloud Native Base Camp",
+                    date: "Mar 2026",
+                    img: "assets/certificates/aws.jpg",
+                    url: "https://drive.google.com/file/d/18sA1_liwRBGLepN1B7gA5GnHMRo6OAju/view"
+                },
+                {
+                    name: "Building Responsive Real-World Websites with HTML and CSS",
+                    issuer: "Udemy",
+                    date: "Jan 2026",
+                    img: null,
+                    url: "https://www.udemy.com/certificate/UC-93d7c497-92ae-46c3-afe8-32bd0f096126/"
+                },
+                {
+                    name: "Red Hat System Administration I",
+                    issuer: "Mahara-Tech (ITI)",
+                    date: "Oct 2025",
+                    img: "assets/certificates/redhat.jpg",
+                    url: "https://drive.google.com/file/d/1NPR7yd3DdyoCN2qA1XbiYpMRP3W0e4qY/view"
+                },
+                {
+                    name: "Standard Embedded Systems Diploma",
+                    issuer: "Edges for Training",
+                    date: "Oct 2023",
+                    img: "assets/certificates/embedded.jpg",
+                    url: "https://drive.google.com/file/d/1eYXPQ8Sr9ofYG5KoCAM64YXN_woICgnT/view"
+                },
+                {
+                    name: "CCNA v7 Training — ITN & SRWE",
+                    issuer: "Telecom Egypt",
+                    date: "Jul 2022",
+                    img: "assets/certificates/ccna.jpg",
+                    url: "https://drive.google.com/file/d/1Z73clBy5OrL_IQ2QICBB5UUp4V5qMlER/view"
+                },
+                {
+                    name: "PCB Design in Altium & CNC Fabrication",
+                    issuer: "AMIT Learning",
+                    date: "Jul 2021",
+                    img: "assets/certificates/pcb.jpg",
+                    url: "https://drive.google.com/file/d/1xSimC1wv2nPNn_tCHcGofx35Io--WeAr/view"
+                },
+                {
+                    name: "Introduction to Software Testing",
+                    issuer: "Mahara-Tech (ITI)",
+                    date: "",
+                    img: "assets/certificates/testing.jpg",
+                    url: "https://drive.google.com/file/d/1ZHo0dtrp2qpaHpl1wIXMXzMXjlbce7iI/view"
                 }
             ]
         },
@@ -457,7 +610,7 @@ function renderProjects() {
             <div class="project-icon">${proj.icon || "📁"}</div>
             <div class="d-flex gap-2 align-items-start" style="padding-top:0.25rem">
               ${proj.demo   ? `<a href="${proj.demo}"   target="_blank" class="proj-icon-btn demo-icon-btn" title="Live Demo">${demoSVG}</a>` : ""}
-              ${proj.github ? `<a href="${proj.github}" target="_blank" class="proj-icon-btn"               title="GitHub">${githubSVG}</a>`  : ""}
+              ${proj.github ? `<a href="${proj.github}" target="_blank" class="proj-icon-btn"               title="${proj.frontend ? "Backend on GitHub" : "GitHub"}">${githubSVG}</a>`  : ""}
             </div>
           </div>
           ${proj.highlight ? `<div class="project-highlight">✦ ${proj.highlight}</div>` : ""}
@@ -466,10 +619,11 @@ function renderProjects() {
           <div class="project-tags">
             ${proj.tech.map(tech => `<span class="tag">${tech}</span>`).join("")}
           </div>
-          ${proj.demo ? `
-            <div class="project-demo-strip">
-              <a href="${proj.demo}" target="_blank" class="demo-strip-link">${demoSVG} Live Demo</a>
-            </div>` : ""}
+          <div class="project-demo-strip">
+            <a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="demo-strip-link">${githubSVG} ${proj.frontend ? "Backend" : "Source Code"}</a>
+            ${proj.frontend ? `<a href="${proj.frontend}" target="_blank" rel="noopener noreferrer" class="demo-strip-link">${githubSVG} Frontend</a>` : ""}
+            ${proj.demo ? `<a href="${proj.demo}" target="_blank" rel="noopener noreferrer" class="demo-strip-link">${demoSVG} Live Demo</a>` : ""}
+          </div>
         </div>
       </div>
     </div>`;
@@ -526,6 +680,31 @@ function renderExperience() {
     `).join("");
 }
 
+function renderCertificates() {
+    const c = t("certificates");
+    document.getElementById("certs-subtitle").textContent = c.subtitle;
+    document.getElementById("certs-title").textContent    = c.title;
+    document.getElementById("certs-grid").innerHTML = c.items.map(cert => `
+        <div class="col-md-6 col-lg-4">
+          <a href="${cert.url}" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
+            <div class="cert-card-media">
+              ${cert.img
+                ? `<img src="${cert.img}" alt="${cert.name} certificate" loading="lazy" />`
+                : `<span class="cert-card-placeholder">${cert.issuer}</span>`}
+            </div>
+            <div class="cert-card-body">
+              <div class="cert-card-name">${cert.name}</div>
+              <div class="cert-card-issuer">${cert.issuer}</div>
+              <div class="cert-card-foot">
+                <span>${cert.date}</span>
+                <span class="cert-card-view">View certificate →</span>
+              </div>
+            </div>
+          </a>
+        </div>
+    `).join("");
+}
+
 function renderContact() {
     const c = t("contact");
     document.getElementById("contact-subtitle").textContent    = c.subtitle;
@@ -547,7 +726,7 @@ function renderContact() {
     const cvTitle = document.getElementById("cv-cta-title");
     const cvDesc  = document.getElementById("cv-cta-desc");
     if (cvTitle) cvTitle.textContent = "My Resume";
-    if (cvDesc)  cvDesc.textContent  = "Want to know more about my experience and skills? Check out my full CV on Google Drive.";
+    if (cvDesc)  cvDesc.textContent  = "Want to know more about my experience and skills? Check out my full CV.";
 }
 
 function renderFooter() {
@@ -564,6 +743,7 @@ function renderAll() {
     renderSkills();
     renderProjects();
     renderExperience();
+    renderCertificates();
     renderContact();
     renderFooter();
     observeReveal();
