@@ -62,6 +62,8 @@ const DATA = {
                     id: 1,
                     featured: true,
                     name: "E-Commerce Platform",
+                    image: "assets/projects/ecommerce-storefront.jpg",
+                    imageAlt: "E-Commerce Platform: Storefront home page",
                     icon: "🛍️",
                     highlight: "Onion Architecture + Stripe",
                     desc: "Full-stack store with an ASP.NET Core API and an Angular storefront. Uses the Repository, Unit of Work and Specification patterns, Redis baskets, Identity with JWT, and Stripe payments with webhooks.",
@@ -81,6 +83,8 @@ const DATA = {
                     id: 2,
                     featured: true,
                     name: "Store Management System",
+                    image: "assets/projects/store-api.jpg",
+                    imageAlt: "Store Management System: Swagger view of the Store API endpoints",
                     icon: "🛒",
                     highlight: "CQRS + Angular Signals",
                     desc: "Full-stack system for managing products, customers and orders. The API applies CQRS with MediatR, JWT authentication and PostgreSQL, and is containerized with Docker. The Angular dashboard uses signals and route guards.",
@@ -100,6 +104,8 @@ const DATA = {
                     id: 3,
                     featured: true,
                     name: "Gym Management System",
+                    image: "assets/projects/gym-sessions.jpg",
+                    imageAlt: "Gym Management System: Training sessions page",
                     icon: "🏋️",
                     highlight: "MVC + N-Tier Architecture",
                     desc: "ASP.NET Core MVC application for managing members, trainers, plans and sessions, with role-based authorization, an analytics view, and the Repository and Unit of Work patterns.",
@@ -118,6 +124,8 @@ const DATA = {
                     id: 4,
                     featured: false,
                     name: "Bank Management System",
+                    image: "assets/projects/bank-console.jpg",
+                    imageAlt: "Bank Management System: Console screens for adding a customer and opening an account",
                     icon: "🏦",
                     highlight: "EF Core + SQL Server",
                     desc: "Console banking application for managing customers, accounts and account status on a relational EF Core data model.",
@@ -585,6 +593,10 @@ function renderProjects() {
     ];
 
     const makeBanner = (proj, idx) => {
+        if (proj.image) return `
+        <a class="project-card-banner project-card-shot" href="${proj.image}" target="_blank" rel="noopener">
+          <img src="${proj.image}" alt="${proj.imageAlt}" loading="lazy">
+        </a>`;
         const style = bannerStyles[idx % bannerStyles.length];
         return `
         <div class="project-card-banner" style="background:${style.bg}">
