@@ -62,7 +62,7 @@ const DATA = {
                     id: 1,
                     featured: true,
                     name: "E-Commerce Platform",
-                    image: "assets/projects/ecommerce-storefront.jpg",
+                    image: "assets/projects/ecommerce-storefront.jpg", page: "projects/ecommerce.html",
                     imageAlt: "E-Commerce Platform: Storefront home page",
                     icon: "🛍️",
                     highlight: "Onion Architecture + Stripe",
@@ -83,7 +83,7 @@ const DATA = {
                     id: 2,
                     featured: true,
                     name: "Store Management System",
-                    image: "assets/projects/store-api.jpg",
+                    image: "assets/projects/store-api.jpg", page: "projects/store.html",
                     imageAlt: "Store Management System: Swagger view of the Store API endpoints",
                     icon: "🛒",
                     highlight: "CQRS + Angular Signals",
@@ -104,7 +104,7 @@ const DATA = {
                     id: 3,
                     featured: true,
                     name: "Gym Management System",
-                    image: "assets/projects/gym-sessions.jpg",
+                    image: "assets/projects/gym-sessions.jpg", page: "projects/gym.html",
                     imageAlt: "Gym Management System: Training sessions page",
                     icon: "🏋️",
                     highlight: "MVC + N-Tier Architecture",
@@ -124,7 +124,7 @@ const DATA = {
                     id: 4,
                     featured: false,
                     name: "Bank Management System",
-                    image: "assets/projects/bank-console.jpg",
+                    image: "assets/projects/bank-console.jpg", page: "projects/bank.html",
                     imageAlt: "Bank Management System: Console screens for adding a customer and opening an account",
                     icon: "🏦",
                     highlight: "EF Core + SQL Server",
@@ -594,7 +594,7 @@ function renderProjects() {
 
     const makeBanner = (proj, idx) => {
         if (proj.image) return `
-        <a class="project-card-banner project-card-shot" href="${proj.image}" target="_blank" rel="noopener">
+        <a class="project-card-banner project-card-shot" href="${proj.page}">
           <img src="${proj.image}" alt="${proj.imageAlt}" loading="lazy">
         </a>`;
         const style = bannerStyles[idx % bannerStyles.length];
